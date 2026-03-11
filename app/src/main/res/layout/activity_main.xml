@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/welcomebackground"
+
+
+
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Connect Three!"
+        android:textSize="72sp"
+        android:textStyle="bold"
+        android:textColor="#008000"
+        android:gravity="center"
+        android:padding="15sp"
+        android:layout_marginBottom="20sp"
+        android:layout_marginLeft="20sp"
+        android:layout_marginRight="20sp"
+        />
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="12"
+        android:textSize="36sp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:background="#ffff"
+        android:hint="Enter Username"
+        android:inputType="text"
+        android:padding="15sp"
+        android:layout_margin="20sp"
+        />
+
+    <Button
+        android:id="@+id/gameButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Good Luck!"
+        android:textSize="36sp"
+        android:padding="15sp"
+        android:layout_margin="20sp"
+        android:textColor="@color/black"
+        android:backgroundTint="#228B22"
+        />
+
+</LinearLayout>
